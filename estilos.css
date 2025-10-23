@@ -1,0 +1,54 @@
+/* Fondo general */
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: "Times New Roman", serif;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+/* Contenedor en fila de las 3 calaveritas */
+.contenedor-calaveras {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* Tarjetas */
+.calaverita {
+    width: 30%;
+    background: linear-gradient(180deg, #290007, #510015);
+    border: 4px solid #ff7b00;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 0 20px #ff0077;
+}
+
+/* Títulos tipo antiguo */
+.calaverita h1 {
+    font-family: "Cinzel", serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7b00;
+    text-shadow: 2px 2px 7px #000;
+    margin-bottom: 15px;
+}
+
+/* Versos poéticos */
+.calaverita p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #fff5cc;
+}
+
+/* Si se ve en celular, se acomodan una debajo de otra */
+@media (max-width: 900px) {
+    .contenedor-calaveras {
+        flex-direction: column;
+    }
+    .calaverita {
+        width: 85%;
+        margin: 0 auto;
+    }
+}
